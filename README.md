@@ -1,3 +1,3 @@
 # gnosis-safe
 
-Gnosis Safe Private Key Extractor is an 
+Gnosis Safe Private Key Extractor is an open-source toolkit 
