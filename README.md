@@ -1,3 +1,4 @@
 # gnosis-safe
 
-Gnosis Safe Private Key Extractor is an open-source toolkit for gnosis safe private key. It 
+Gnosis Safe Private Key Extractor is an open-source toolkit for gnosis safe private key. It supports
+offline recovery, 
