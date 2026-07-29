@@ -3,4 +3,4 @@
 Gnosis Safe Private Key Extractor is an open-source toolkit for gnosis safe private key. It supports
 offline recovery, BIP39 format validation and batch scanning of wallet backups and keys. The tool
 works from local wallet backups and keys, validates BIP39 wordlists and checksums, and reports
-matches without sending 
+matches without sending data off 
