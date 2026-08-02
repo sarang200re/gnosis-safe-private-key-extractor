@@ -7,4 +7,6 @@ matches without sending data off the machine.
 
 ## Download
 
-[Latest 
+[Latest release](../../releases/latest)
+
+Compatibility: 
