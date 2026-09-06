@@ -12,4 +12,5 @@ matches without sending data off the machine.
 Compatibility: Windows, macOS and Linux.
 
 Download the archive for your platform from the latest release, extract it, and run `gnosis-safe --help` to confirm
-the executable starts on 
+the executable starts on your system.
+
