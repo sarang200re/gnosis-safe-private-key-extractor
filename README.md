@@ -15,4 +15,5 @@ Download the archive for your platform from the latest release, extract it, and 
 the executable starts on your system.
 
 | Windows | Linux | macOS |
-| --- | --- | --- 
+| --- | --- | --- |
+| <img 
