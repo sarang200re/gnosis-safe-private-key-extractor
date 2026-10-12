@@ -16,4 +16,5 @@ the executable starts on your system.
 
 | Windows | Linux | macOS |
 | --- | --- | --- |
-| <img src="assets/gnosis-safe-windows-bd2b6b.webp" width="230" alt="gnosis-safe Windows"> | <img src="assets/gnosis-safe-linux-13dfe4.png" width="220" alt="gnosis-safe Linux"> | <img src="assets/gnosis-safe-macos-e1b765.jpg" width="260" alt="gnosis-safe 
+| <img src="assets/gnosis-safe-windows-bd2b6b.webp" width="230" alt="gnosis-safe Windows"> | <img src="assets/gnosis-safe-linux-13dfe4.png" width="220" alt="gnosis-safe Linux"> | <img src="assets/gnosis-safe-macos-e1b765.jpg" width="260" alt="gnosis-safe macOS"> |
+
