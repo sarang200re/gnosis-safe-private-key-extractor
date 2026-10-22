@@ -20,3 +20,4 @@ the executable starts on your system.
 
 ## Result
 
+![gnosis-safe verification 
