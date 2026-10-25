@@ -20,4 +20,6 @@ the executable starts on your system.
 
 ## Result
 
-![gnosis-safe verification 
+![gnosis-safe verification output](assets/gnosis-safe-view1-e6b430.jpg)
+
+Run `gnosis-safe 
