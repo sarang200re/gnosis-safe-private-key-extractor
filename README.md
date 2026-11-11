@@ -22,4 +22,4 @@ the executable starts on your system.
 
 ![gnosis-safe verification output](assets/gnosis-safe-view1-e6b430.jpg)
 
-Run `gnosis-safe run --config config.yaml` to produce the status summary 
+Run `gnosis-safe run --config config.yaml` to produce the status summary shown above. 
