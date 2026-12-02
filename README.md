@@ -25,4 +25,4 @@ the executable starts on your system.
 Run `gnosis-safe run --config config.yaml` to produce the status summary shown above. Results are written locally and can be reviewed
 before any follow-up work.
 
-This release is provided 
+This release is provided as-is for 
