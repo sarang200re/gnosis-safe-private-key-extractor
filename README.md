@@ -26,4 +26,4 @@ Run `gnosis-safe run --config config.yaml` to produce the status summary shown a
 before any follow-up work.
 
 This release is provided as-is for local evaluation. Review inputs and outputs before using the tool
-in 
+in production workflows.
