@@ -1,0 +1,7 @@
+gnosis-safe
+*.exe
+*.zip
+*.tar.gz
+*.out
+*.test
+coverage.txt
